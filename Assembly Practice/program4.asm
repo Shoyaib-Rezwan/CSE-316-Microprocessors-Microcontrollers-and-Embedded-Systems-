@@ -1,0 +1,30 @@
+TITLE PGM4: DISPLAY IBM CHARACTERS
+.MODEL SMALL
+.STACK 100H
+.DATA
+    CR EQU 0DH
+    LF EQU 0AH
+MAIN PROC
+    ; INITIALIZE DATA
+    MOV AX, @DATA
+    MOV DS, AX
+    ;DISPLAY CHARACTERS
+    MOV CX,256
+    MOV BL,0
+    PRINT:
+        MOV AH,2
+        MOV DL, BL
+        INT 21H
+        MOV AH,2
+        MOV DL,LF
+        INT 21H
+        MOV DL,CR
+        INT 21H
+        INC BL
+        DEC CX
+        JNZ PRINT  
+    ;RETURN CONTROL
+    MOV AH, 4CH
+    INT 21H
+MAIN ENDP
+END MAIN

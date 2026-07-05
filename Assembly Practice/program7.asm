@@ -1,0 +1,22 @@
+TITLE PGM7: SUM OF ELEMENTS IN ARRAY
+.MODEL SMALL
+.STACK 100H
+.DATA 
+    W DW 10, 20, 30, 40, 50, 60, 70, 80, 90, 100
+    LEN DW 10
+.CODE
+MAIN PROC
+    MOV AX, @DATA
+    MOV DS, AX             
+    MOV AX, 0   ; SUM=0
+    MOV CX, LEN ; COUNTER=10
+    LEA SI, W   ; SI= &W
+    ADDLOOP:
+        ADD AX, [SI]    ;SUM+=W[I]
+        ADD SI, 2       ; I+=2
+        LOOP ADDLOOP    ;
+    INT 20H ; HAVE TO STORE DATA IN AX, SO CAN'T OVERRIDE IT
+MAIN ENDP
+END MAIN
+    
+    
