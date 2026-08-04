@@ -2,34 +2,51 @@ TITLE PGM9: CONVERT LOWER TO UPPERCASE
 .MODEL SMALL
 .STACK 100H
 .DATA 
-    MSG DB 'I am Md. Shoyaib Rezwan$'
-    LEN DB 23 
-.CODE
+MSG1 DB 'ENTER YOUR INPUT HERE: $'
+MSG2 DB 100 DUP(?)
+CRLF DB 0DH, 0AH, '$'
+
 MAIN PROC
     MOV AX, @DATA
-    MOV DS, AX 
-    MOV CX, 0
-    MOV CL, LEN
-    JCXZ RETURN
+    MOV DS, AX
+    MOV AH,9
+    LEA DX,MSG1
+    INT 21H
+    
+    MOV AH, 1
+    XOR SI, SI
+    WHILE1:
+    INT 21H
+    CMP AL, 0DH
+    JE CAPITALIZE
+    MOV MSG2[SI], AL
+    INC SI
+    JMP WHILE1
+    
+    CAPITALIZE:
+    MOV CX, SI
     XOR SI,SI
-    CONVERT:
-        CMP MSG[SI],'a'
-        JL LOOPBACK
-        CMP MSG[SI], 'z'
-        JG LOOPBACK
-        SUB MSG[SI], 20H
-    LOOPBACK:     
-        INC SI
-        LOOP CONVERT
+    WHILE2:
+    CMP MSG2[SI], 'a'
+    JL LOOPWHILE2
+    CMP MSG2[SI], 'z'
+    JG LOOPWHILE2
+    SUB MSG2[SI], 20H
+    LOOPWHILE2:
+    INC SI
+    LOOP WHILE2
+    
     PRINT:
-        MOV AH, 9
-        LEA DX, MSG
-        INT 21H
+    MOV MSG2[SI], '$'
+    MOV AH, 9
+    LEA DX, CRLF
+    INT 21H
+    LEA DX, MSG2
+    INT 21H
+    
     RETURN:
-        MOV AH, 04CH
-        INT 21H 
-              
+    MOV AH,04CH
+    INT 21H
 MAIN ENDP
-END MAIN       
-    
-    
+
+END MAIN

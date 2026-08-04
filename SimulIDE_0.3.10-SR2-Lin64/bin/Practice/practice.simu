@@ -1,0 +1,495 @@
+<circuit noLinStep="10" animate="0" noLinAcc="5" reactStep="50" type="simulide_0.1" speed="1000000">
+ 
+Ground-229: 
+<item labelrot="0" vflip="1" id="Ground-229" valLabRot="0" itemtype="Ground" valLabelx="0" hflip="1" labelx="-16" objectName="Ground-229" labely="-24" Show_id="false" rotation="0" x="-276" y="-236" valLabely="0"/>
+ 
+Push-226: 
+<item labelrot="0" vflip="1" id="Push-226" valLabRot="0" itemtype="Push" valLabelx="0" hflip="1" labelx="-16" objectName="Push-226" labely="-24" Show_id="false" rotation="0" x="-220" y="-484" valLabely="0"/>
+ 
+Resistor-96: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-556" y="-140" hflip="1" Resistance="100" id="Resistor-96" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-96" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Led-94: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-524" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-94" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-94" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Resistor-93: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-404" y="-140" hflip="1" Resistance="100" id="Resistor-93" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-93" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Led-92: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-332" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-92" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-92" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Led-91: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-388" hflip="1" Resistance="0.6" id="Led-91" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-91" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Led-90: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-420" hflip="1" Resistance="0.6" id="Led-90" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-90" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Resistor-89: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-484" hflip="1" Resistance="100" id="Resistor-89" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-89" rotation="0" Show_id="false" vflip="1"/>
+ 
+Led-88: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-452" hflip="1" Resistance="0.6" id="Led-88" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-88" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Led-87: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-372" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-87" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-87" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Led-86: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-260" hflip="1" Resistance="0.6" id="Led-86" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-86" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Resistor-85: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-420" hflip="1" Resistance="100" id="Resistor-85" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-85" rotation="0" Show_id="false" vflip="1"/>
+ 
+Resistor-82: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-324" hflip="1" Resistance="100" id="Resistor-82" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-82" rotation="0" Show_id="false" vflip="1"/>
+ 
+Resistor-81: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-596" y="-140" hflip="1" Resistance="100" id="Resistor-81" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-81" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Resistor-80: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-452" hflip="1" Resistance="100" id="Resistor-80" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-80" rotation="0" Show_id="false" vflip="1"/>
+ 
+Led-77: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-356" hflip="1" Resistance="0.6" id="Led-77" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-77" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Led-76: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-324" hflip="1" Resistance="0.6" id="Led-76" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-76" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Resistor-75: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-292" hflip="1" Resistance="100" id="Resistor-75" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-75" rotation="0" Show_id="false" vflip="1"/>
+ 
+Resistor-73: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-388" hflip="1" Resistance="100" id="Resistor-73" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-73" rotation="0" Show_id="false" vflip="1"/>
+ 
+Resistor-72: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-444" y="-140" hflip="1" Resistance="100" id="Resistor-72" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-72" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Resistor-71: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-332" y="-140" hflip="1" Resistance="100" id="Resistor-71" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-71" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Resistor-70: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-356" hflip="1" Resistance="100" id="Resistor-70" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-70" rotation="0" Show_id="false" vflip="1"/>
+ 
+Resistor-69: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-524" y="-140" hflip="1" Resistance="100" id="Resistor-69" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-69" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Led-68: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-404" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-68" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-68" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Ground-67: 
+<item labelrot="0" vflip="1" id="Ground-67" valLabRot="0" itemtype="Ground" valLabelx="0" hflip="1" labelx="-16" objectName="Ground-67" labely="-24" Show_id="false" rotation="0" x="-732" y="-28" valLabely="0"/>
+ 
+Led-66: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-292" hflip="1" Resistance="0.6" id="Led-66" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-66" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Resistor-65: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-372" y="-140" hflip="1" Resistance="100" id="Resistor-65" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-65" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Led-63: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-484" hflip="1" Resistance="0.6" id="Led-63" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-63" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Led-62: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-596" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-62" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-62" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Led-61: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-556" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-61" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-61" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Resistor-60: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-260" hflip="1" Resistance="100" id="Resistor-60" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-60" rotation="0" Show_id="false" vflip="1"/>
+ 
+Led-59: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-484" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-59" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-59" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Node-57: 
+<item labelrot="0" vflip="1" id="Node-57" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-57" labely="-24" Show_id="false" rotation="0" x="-372" y="-52" valLabely="0"/>
+ 
+Node-56: 
+<item labelrot="0" vflip="1" id="Node-56" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-56" labely="-24" Show_id="false" rotation="0" x="-404" y="-52" valLabely="0"/>
+ 
+Node-55: 
+<item labelrot="0" vflip="1" id="Node-55" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-55" labely="-24" Show_id="false" rotation="0" x="-444" y="-52" valLabely="0"/>
+ 
+Node-54: 
+<item labelrot="0" vflip="1" id="Node-54" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-54" labely="-24" Show_id="false" rotation="0" x="-484" y="-52" valLabely="0"/>
+ 
+Node-53: 
+<item labelrot="0" vflip="1" id="Node-53" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-53" labely="-24" Show_id="false" rotation="0" x="-524" y="-52" valLabely="0"/>
+ 
+Node-52: 
+<item labelrot="0" vflip="1" id="Node-52" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-52" labely="-24" Show_id="false" rotation="0" x="-556" y="-52" valLabely="0"/>
+ 
+Node-51: 
+<item labelrot="0" vflip="1" id="Node-51" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-51" labely="-24" Show_id="false" rotation="0" x="-596" y="-52" valLabely="0"/>
+ 
+Node-50: 
+<item labelrot="0" vflip="1" id="Node-50" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-50" labely="-24" Show_id="false" rotation="0" x="-732" y="-52" valLabely="0"/>
+ 
+Led-49: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-260" hflip="1" Resistance="0.6" id="Led-49" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-49" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Led-48: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-292" hflip="1" Resistance="0.6" id="Led-48" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-48" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Led-47: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-324" hflip="1" Resistance="0.6" id="Led-47" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-47" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Led-46: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-388" hflip="1" Resistance="0.6" id="Led-46" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-46" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Led-45: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-356" hflip="1" Resistance="0.6" id="Led-45" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-45" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Led-44: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-420" hflip="1" Resistance="0.6" id="Led-44" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-44" rotation="-180" Show_id="false" vflip="1"/>
+ 
+atmega32-43: 
+<item valLabely="0" Program="main.hex" valLabelx="0" labely="-20" Ser_Monitor="false" labelrot="0" valLabRot="0" x="-356" Mhz="16" Ser_Port="false" y="-492" hflip="1" id="atmega32-43" itemtype="AVR" labelx="0" objectName="atmega32-43" rotation="0" Show_id="true" vflip="1"/>
+ 
+Led-42: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-484" hflip="1" Resistance="0.6" id="Led-42" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-42" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Resistor-41: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-484" hflip="1" Resistance="100" id="Resistor-41" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-41" rotation="0" Show_id="false" vflip="1"/>
+ 
+Ground-40: 
+<item labelrot="0" vflip="1" id="Ground-40" valLabRot="0" itemtype="Ground" valLabelx="0" hflip="1" labelx="-16" objectName="Ground-40" labely="-24" Show_id="false" rotation="0" x="-732" y="-28" valLabely="0"/>
+ 
+Led-39: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-636" MaxCurrent="0.03" Grounded="false" y="-452" hflip="1" Resistance="0.6" id="Led-39" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-39" rotation="-180" Show_id="false" vflip="1"/>
+ 
+Node-38: 
+<item labelrot="0" vflip="1" id="Node-38" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-38" labely="-24" Show_id="false" rotation="0" x="-732" y="-452" valLabely="0"/>
+ 
+Node-37: 
+<item labelrot="0" vflip="1" id="Node-37" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-37" labely="-24" Show_id="false" rotation="0" x="-732" y="-420" valLabely="0"/>
+ 
+Node-36: 
+<item labelrot="0" vflip="1" id="Node-36" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-36" labely="-24" Show_id="false" rotation="0" x="-732" y="-388" valLabely="0"/>
+ 
+Node-35: 
+<item labelrot="0" vflip="1" id="Node-35" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-35" labely="-24" Show_id="false" rotation="0" x="-732" y="-356" valLabely="0"/>
+ 
+Node-34: 
+<item labelrot="0" vflip="1" id="Node-34" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-34" labely="-24" Show_id="false" rotation="0" x="-732" y="-324" valLabely="0"/>
+ 
+Node-33: 
+<item labelrot="0" vflip="1" id="Node-33" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-33" labely="-24" Show_id="false" rotation="0" x="-732" y="-292" valLabely="0"/>
+ 
+Node-32: 
+<item labelrot="0" vflip="1" id="Node-32" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-32" labely="-24" Show_id="false" rotation="0" x="-732" y="-260" valLabely="0"/>
+ 
+Resistor-31: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-452" hflip="1" Resistance="100" id="Resistor-31" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-31" rotation="0" Show_id="false" vflip="1"/>
+ 
+Resistor-30: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-420" hflip="1" Resistance="100" id="Resistor-30" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-30" rotation="0" Show_id="false" vflip="1"/>
+ 
+Resistor-29: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-388" hflip="1" Resistance="100" id="Resistor-29" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-29" rotation="0" Show_id="false" vflip="1"/>
+ 
+Resistor-28: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-356" hflip="1" Resistance="100" id="Resistor-28" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-28" rotation="0" Show_id="false" vflip="1"/>
+ 
+Resistor-27: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-324" hflip="1" Resistance="100" id="Resistor-27" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-27" rotation="0" Show_id="false" vflip="1"/>
+ 
+Resistor-26: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-292" hflip="1" Resistance="100" id="Resistor-26" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-26" rotation="0" Show_id="false" vflip="1"/>
+ 
+Resistor-25: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-588" y="-260" hflip="1" Resistance="100" id="Resistor-25" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-25" rotation="0" Show_id="false" vflip="1"/>
+ 
+Led-16: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-596" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-16" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-16" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Resistor-15: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-596" y="-140" hflip="1" Resistance="100" id="Resistor-15" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-15" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Resistor-14: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-556" y="-140" hflip="1" Resistance="100" id="Resistor-14" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-14" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Led-13: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-556" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-13" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-13" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Resistor-12: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-484" y="-140" hflip="1" Resistance="100" id="Resistor-12" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-12" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Led-11: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-524" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-11" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-11" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Resistor-10: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-524" y="-140" hflip="1" Resistance="100" id="Resistor-10" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-10" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Led-9: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-484" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-9" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-9" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Resistor-8: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-444" y="-140" hflip="1" Resistance="100" id="Resistor-8" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-8" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Led-7: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-404" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-7" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-7" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Led-6: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-444" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-6" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-6" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Resistor-5: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-404" y="-140" hflip="1" Resistance="100" id="Resistor-5" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-5" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Resistor-4: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-332" y="-140" hflip="1" Resistance="100" id="Resistor-4" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-4" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Led-3: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-372" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-3" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-3" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Led-2: 
+<item valLabely="0" Color="0" valLabelx="0" labely="-24" labelrot="0" valLabRot="0" x="-332" MaxCurrent="0.03" Grounded="false" y="-100" hflip="1" Resistance="0.6" id="Led-2" itemtype="Led" labelx="-16" Threshold="2.4" objectName="Led-2" rotation="-270" Show_id="false" vflip="1"/>
+ 
+Resistor-1: 
+<item valLabely="6" Show_res="true" valLabelx="-16" labely="-24" labelrot="0" valLabRot="0" x="-372" y="-140" hflip="1" Resistance="100" id="Resistor-1" Unit=" Ω" itemtype="Resistor" labelx="-12" objectName="Resistor-1" rotation="-90" Show_id="false" vflip="1"/>
+ 
+Node-224: 
+<item labelrot="0" vflip="1" id="Node-224" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-224" labely="-24" Show_id="false" rotation="0" x="-524" y="-52" valLabely="0"/>
+ 
+Node-221: 
+<item labelrot="0" vflip="1" id="Node-221" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-221" labely="-24" Show_id="false" rotation="0" x="-732" y="-324" valLabely="0"/>
+ 
+Node-215: 
+<item labelrot="0" vflip="1" id="Node-215" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-215" labely="-24" Show_id="false" rotation="0" x="-372" y="-52" valLabely="0"/>
+ 
+Node-211: 
+<item labelrot="0" vflip="1" id="Node-211" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-211" labely="-24" Show_id="false" rotation="0" x="-732" y="-292" valLabely="0"/>
+ 
+Node-210: 
+<item labelrot="0" vflip="1" id="Node-210" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-210" labely="-24" Show_id="false" rotation="0" x="-732" y="-260" valLabely="0"/>
+ 
+Node-205: 
+<item labelrot="0" vflip="1" id="Node-205" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-205" labely="-24" Show_id="false" rotation="0" x="-596" y="-52" valLabely="0"/>
+ 
+Node-203: 
+<item labelrot="0" vflip="1" id="Node-203" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-203" labely="-24" Show_id="false" rotation="0" x="-556" y="-52" valLabely="0"/>
+ 
+Node-199: 
+<item labelrot="0" vflip="1" id="Node-199" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-199" labely="-24" Show_id="false" rotation="0" x="-732" y="-452" valLabely="0"/>
+ 
+Node-198: 
+<item labelrot="0" vflip="1" id="Node-198" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-198" labely="-24" Show_id="false" rotation="0" x="-404" y="-52" valLabely="0"/>
+ 
+Node-196: 
+<item labelrot="0" vflip="1" id="Node-196" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-196" labely="-24" Show_id="false" rotation="0" x="-732" y="-388" valLabely="0"/>
+ 
+Node-185: 
+<item labelrot="0" vflip="1" id="Node-185" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-185" labely="-24" Show_id="false" rotation="0" x="-732" y="-356" valLabely="0"/>
+ 
+Node-184: 
+<item labelrot="0" vflip="1" id="Node-184" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-184" labely="-24" Show_id="false" rotation="0" x="-484" y="-52" valLabely="0"/>
+ 
+Node-175: 
+<item labelrot="0" vflip="1" id="Node-175" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-175" labely="-24" Show_id="false" rotation="0" x="-444" y="-52" valLabely="0"/>
+ 
+Node-174: 
+<item labelrot="0" vflip="1" id="Node-174" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-174" labely="-24" Show_id="false" rotation="0" x="-732" y="-420" valLabely="0"/>
+ 
+Node-173: 
+<item labelrot="0" vflip="1" id="Node-173" valLabRot="0" itemtype="Node" valLabelx="0" hflip="1" labelx="-16" objectName="Node-173" labely="-24" Show_id="false" rotation="0" x="-732" y="-52" valLabely="0"/>
+ 
+Connector-112: 
+<item startpinid="Resistor-41-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-113" labely="-24" labelrot="0" valLabRot="0" x="-604" y="-484" hflip="1" pointList="-604,-484,-620,-484" id="Connector-112" endpinid="Led-42-lPin" itemtype="Connector" labelx="-16" objectName="Connector-112" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-114: 
+<item startpinid="atmega32-43-PB0" valLabely="0" valLabelx="0" enodeid="Circ_eNode-115" labely="-24" labelrot="0" valLabRot="0" x="-364" y="-484" hflip="1" pointList="-364,-484,-572,-484" id="Connector-114" endpinid="Resistor-41-rPin" itemtype="Connector" labelx="-16" objectName="Connector-114" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-116: 
+<item startpinid="Led-39-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-652" y="-452" hflip="1" pointList="-652,-452,-732,-452" id="Connector-116" endpinid="Node-38-1" itemtype="Connector" labelx="-16" objectName="Connector-116" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-118: 
+<item startpinid="Node-38-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-732" y="-452" hflip="1" pointList="-732,-452,-732,-484,-652,-484" id="Connector-118" endpinid="Led-42-rPin" itemtype="Connector" labelx="-16" objectName="Connector-118" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-119: 
+<item startpinid="Led-44-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-652" y="-420" hflip="1" pointList="-652,-420,-732,-420" id="Connector-119" endpinid="Node-37-1" itemtype="Connector" labelx="-16" objectName="Connector-119" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-120: 
+<item startpinid="Node-37-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-732" y="-420" hflip="1" pointList="-732,-420,-732,-452" id="Connector-120" endpinid="Node-38-0" itemtype="Connector" labelx="-16" objectName="Connector-120" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-121: 
+<item startpinid="Led-46-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-652" y="-388" hflip="1" pointList="-652,-388,-732,-388" id="Connector-121" endpinid="Node-36-1" itemtype="Connector" labelx="-16" objectName="Connector-121" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-122: 
+<item startpinid="Node-36-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-732" y="-388" hflip="1" pointList="-732,-388,-732,-420" id="Connector-122" endpinid="Node-37-0" itemtype="Connector" labelx="-16" objectName="Connector-122" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-123: 
+<item startpinid="Led-45-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-652" y="-356" hflip="1" pointList="-652,-356,-732,-356" id="Connector-123" endpinid="Node-35-1" itemtype="Connector" labelx="-16" objectName="Connector-123" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-124: 
+<item startpinid="Node-35-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-732" y="-356" hflip="1" pointList="-732,-356,-732,-388" id="Connector-124" endpinid="Node-36-0" itemtype="Connector" labelx="-16" objectName="Connector-124" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-125: 
+<item startpinid="Led-47-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-652" y="-324" hflip="1" pointList="-652,-324,-732,-324" id="Connector-125" endpinid="Node-34-1" itemtype="Connector" labelx="-16" objectName="Connector-125" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-126: 
+<item startpinid="Node-34-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-732" y="-324" hflip="1" pointList="-732,-324,-732,-356" id="Connector-126" endpinid="Node-35-0" itemtype="Connector" labelx="-16" objectName="Connector-126" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-127: 
+<item startpinid="Led-48-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-652" y="-292" hflip="1" pointList="-652,-292,-732,-292" id="Connector-127" endpinid="Node-33-1" itemtype="Connector" labelx="-16" objectName="Connector-127" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-128: 
+<item startpinid="Node-33-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-732" y="-292" hflip="1" pointList="-732,-292,-732,-324" id="Connector-128" endpinid="Node-34-0" itemtype="Connector" labelx="-16" objectName="Connector-128" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-129: 
+<item startpinid="Led-49-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-652" y="-260" hflip="1" pointList="-652,-260,-732,-260" id="Connector-129" endpinid="Node-32-1" itemtype="Connector" labelx="-16" objectName="Connector-129" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-130: 
+<item startpinid="Node-32-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-732" y="-260" hflip="1" pointList="-732,-260,-732,-292" id="Connector-130" endpinid="Node-33-0" itemtype="Connector" labelx="-16" objectName="Connector-130" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-131: 
+<item startpinid="Resistor-31-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-132" labely="-24" labelrot="0" valLabRot="0" x="-604" y="-452" hflip="1" pointList="-604,-452,-620,-452" id="Connector-131" endpinid="Led-39-lPin" itemtype="Connector" labelx="-16" objectName="Connector-131" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-133: 
+<item startpinid="Resistor-30-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-134" labely="-24" labelrot="0" valLabRot="0" x="-604" y="-420" hflip="1" pointList="-604,-420,-620,-420" id="Connector-133" endpinid="Led-44-lPin" itemtype="Connector" labelx="-16" objectName="Connector-133" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-135: 
+<item startpinid="Resistor-29-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-136" labely="-24" labelrot="0" valLabRot="0" x="-604" y="-388" hflip="1" pointList="-604,-388,-620,-388" id="Connector-135" endpinid="Led-46-lPin" itemtype="Connector" labelx="-16" objectName="Connector-135" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-137: 
+<item startpinid="Resistor-28-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-138" labely="-24" labelrot="0" valLabRot="0" x="-604" y="-356" hflip="1" pointList="-604,-356,-620,-356" id="Connector-137" endpinid="Led-45-lPin" itemtype="Connector" labelx="-16" objectName="Connector-137" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-139: 
+<item startpinid="Resistor-27-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-140" labely="-24" labelrot="0" valLabRot="0" x="-604" y="-324" hflip="1" pointList="-604,-324,-620,-324" id="Connector-139" endpinid="Led-47-lPin" itemtype="Connector" labelx="-16" objectName="Connector-139" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-141: 
+<item startpinid="Resistor-26-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-142" labely="-24" labelrot="0" valLabRot="0" x="-604" y="-292" hflip="1" pointList="-604,-292,-620,-292" id="Connector-141" endpinid="Led-48-lPin" itemtype="Connector" labelx="-16" objectName="Connector-141" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-143: 
+<item startpinid="Resistor-25-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-144" labely="-24" labelrot="0" valLabRot="0" x="-604" y="-260" hflip="1" pointList="-604,-260,-620,-260" id="Connector-143" endpinid="Led-49-lPin" itemtype="Connector" labelx="-16" objectName="Connector-143" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-145: 
+<item startpinid="Resistor-31-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-146" labely="-24" labelrot="0" valLabRot="0" x="-572" y="-452" hflip="1" pointList="-572,-452,-572,-476,-364,-476" id="Connector-145" endpinid="atmega32-43-PB1" itemtype="Connector" labelx="-16" objectName="Connector-145" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-147: 
+<item startpinid="Resistor-30-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-148" labely="-24" labelrot="0" valLabRot="0" x="-572" y="-420" hflip="1" pointList="-572,-420,-540,-420,-540,-468,-364,-468" id="Connector-147" endpinid="atmega32-43-PB2" itemtype="Connector" labelx="-16" objectName="Connector-147" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-149: 
+<item startpinid="Resistor-29-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-150" labely="-24" labelrot="0" valLabRot="0" x="-572" y="-388" hflip="1" pointList="-572,-388,-532,-388,-532,-460,-364,-460" id="Connector-149" endpinid="atmega32-43-PB3" itemtype="Connector" labelx="-16" objectName="Connector-149" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-151: 
+<item startpinid="Resistor-28-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-152" labely="-24" labelrot="0" valLabRot="0" x="-572" y="-356" hflip="1" pointList="-572,-356,-524,-356,-524,-452,-364,-452" id="Connector-151" endpinid="atmega32-43-PB4" itemtype="Connector" labelx="-16" objectName="Connector-151" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-153: 
+<item startpinid="Resistor-27-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-154" labely="-24" labelrot="0" valLabRot="0" x="-572" y="-324" hflip="1" pointList="-572,-324,-516,-324,-516,-444,-364,-444" id="Connector-153" endpinid="atmega32-43-PB5" itemtype="Connector" labelx="-16" objectName="Connector-153" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-155: 
+<item startpinid="Resistor-26-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-156" labely="-24" labelrot="0" valLabRot="0" x="-572" y="-292" hflip="1" pointList="-572,-292,-508,-292,-508,-436,-364,-436" id="Connector-155" endpinid="atmega32-43-PB6" itemtype="Connector" labelx="-16" objectName="Connector-155" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-157: 
+<item startpinid="Resistor-25-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-158" labely="-24" labelrot="0" valLabRot="0" x="-572" y="-260" hflip="1" pointList="-572,-260,-500,-260,-500,-428,-364,-428" id="Connector-157" endpinid="atmega32-43-PB7" itemtype="Connector" labelx="-16" objectName="Connector-157" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-175: 
+<item startpinid="Resistor-15-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-176" labely="-24" labelrot="0" valLabRot="0" x="-596" y="-124" hflip="1" pointList="-596,-124,-596,-116" id="Connector-175" endpinid="Led-16-lPin" itemtype="Connector" labelx="-16" objectName="Connector-175" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-177: 
+<item startpinid="Resistor-14-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-178" labely="-24" labelrot="0" valLabRot="0" x="-556" y="-124" hflip="1" pointList="-556,-124,-556,-116" id="Connector-177" endpinid="Led-13-lPin" itemtype="Connector" labelx="-16" objectName="Connector-177" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-179: 
+<item startpinid="Resistor-10-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-180" labely="-24" labelrot="0" valLabRot="0" x="-524" y="-124" hflip="1" pointList="-524,-124,-524,-116" id="Connector-179" endpinid="Led-11-lPin" itemtype="Connector" labelx="-16" objectName="Connector-179" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-181: 
+<item startpinid="Resistor-12-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-182" labely="-24" labelrot="0" valLabRot="0" x="-484" y="-124" hflip="1" pointList="-484,-124,-484,-116" id="Connector-181" endpinid="Led-9-lPin" itemtype="Connector" labelx="-16" objectName="Connector-181" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-183: 
+<item startpinid="Resistor-8-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-184" labely="-24" labelrot="0" valLabRot="0" x="-444" y="-124" hflip="1" pointList="-444,-124,-444,-116" id="Connector-183" endpinid="Led-6-lPin" itemtype="Connector" labelx="-16" objectName="Connector-183" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-185: 
+<item startpinid="Resistor-5-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-186" labely="-24" labelrot="0" valLabRot="0" x="-404" y="-124" hflip="1" pointList="-404,-124,-404,-116" id="Connector-185" endpinid="Led-7-lPin" itemtype="Connector" labelx="-16" objectName="Connector-185" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-187: 
+<item startpinid="Resistor-4-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-188" labely="-24" labelrot="0" valLabRot="0" x="-332" y="-124" hflip="1" pointList="-332,-124,-332,-116" id="Connector-187" endpinid="Led-2-lPin" itemtype="Connector" labelx="-16" objectName="Connector-187" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-189: 
+<item startpinid="Resistor-1-lPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-190" labely="-24" labelrot="0" valLabRot="0" x="-372" y="-124" hflip="1" pointList="-372,-124,-372,-116" id="Connector-189" endpinid="Led-3-lPin" itemtype="Connector" labelx="-16" objectName="Connector-189" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-191: 
+<item startpinid="Ground-40-Gnd" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-732" y="-44" hflip="1" pointList="-732,-44,-732,-52" id="Connector-191" endpinid="Node-50-0" itemtype="Connector" labelx="-16" objectName="Connector-191" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-192: 
+<item startpinid="Led-2-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-332" y="-84" hflip="1" pointList="-332,-84,-332,-52,-372,-52" id="Connector-192" endpinid="Node-57-0" itemtype="Connector" labelx="-16" objectName="Connector-192" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-193: 
+<item startpinid="Node-50-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-732" y="-52" hflip="1" pointList="-732,-52,-732,-260" id="Connector-193" endpinid="Node-32-0" itemtype="Connector" labelx="-16" objectName="Connector-193" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-194: 
+<item startpinid="Led-16-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-596" y="-84" hflip="1" pointList="-596,-84,-596,-52" id="Connector-194" endpinid="Node-51-1" itemtype="Connector" labelx="-16" objectName="Connector-194" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-195: 
+<item startpinid="Node-51-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-596" y="-52" hflip="1" pointList="-596,-52,-732,-52" id="Connector-195" endpinid="Node-50-1" itemtype="Connector" labelx="-16" objectName="Connector-195" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-196: 
+<item startpinid="Led-13-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-556" y="-84" hflip="1" pointList="-556,-84,-556,-52" id="Connector-196" endpinid="Node-52-1" itemtype="Connector" labelx="-16" objectName="Connector-196" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-197: 
+<item startpinid="Node-52-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-556" y="-52" hflip="1" pointList="-556,-52,-596,-52" id="Connector-197" endpinid="Node-51-0" itemtype="Connector" labelx="-16" objectName="Connector-197" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-198: 
+<item startpinid="Led-11-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-524" y="-84" hflip="1" pointList="-524,-84,-524,-52" id="Connector-198" endpinid="Node-53-1" itemtype="Connector" labelx="-16" objectName="Connector-198" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-199: 
+<item startpinid="Node-53-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-524" y="-52" hflip="1" pointList="-524,-52,-556,-52" id="Connector-199" endpinid="Node-52-0" itemtype="Connector" labelx="-16" objectName="Connector-199" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-200: 
+<item startpinid="Led-9-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-484" y="-84" hflip="1" pointList="-484,-84,-484,-52" id="Connector-200" endpinid="Node-54-1" itemtype="Connector" labelx="-16" objectName="Connector-200" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-201: 
+<item startpinid="Node-54-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-484" y="-52" hflip="1" pointList="-484,-52,-524,-52" id="Connector-201" endpinid="Node-53-0" itemtype="Connector" labelx="-16" objectName="Connector-201" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-202: 
+<item startpinid="Led-6-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-444" y="-84" hflip="1" pointList="-444,-84,-444,-52" id="Connector-202" endpinid="Node-55-1" itemtype="Connector" labelx="-16" objectName="Connector-202" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-203: 
+<item startpinid="Node-55-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-444" y="-52" hflip="1" pointList="-444,-52,-484,-52" id="Connector-203" endpinid="Node-54-0" itemtype="Connector" labelx="-16" objectName="Connector-203" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-204: 
+<item startpinid="Led-7-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-404" y="-84" hflip="1" pointList="-404,-84,-404,-52" id="Connector-204" endpinid="Node-56-1" itemtype="Connector" labelx="-16" objectName="Connector-204" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-205: 
+<item startpinid="Node-56-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-404" y="-52" hflip="1" pointList="-404,-52,-444,-52" id="Connector-205" endpinid="Node-55-0" itemtype="Connector" labelx="-16" objectName="Connector-205" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-206: 
+<item startpinid="Led-3-rPin" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-372" y="-84" hflip="1" pointList="-372,-84,-372,-52" id="Connector-206" endpinid="Node-57-1" itemtype="Connector" labelx="-16" objectName="Connector-206" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-207: 
+<item startpinid="Node-57-2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-117" labely="-24" labelrot="0" valLabRot="0" x="-372" y="-52" hflip="1" pointList="-372,-52,-404,-52" id="Connector-207" endpinid="Node-56-0" itemtype="Connector" labelx="-16" objectName="Connector-207" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-208: 
+<item startpinid="atmega32-43-PD0" valLabely="0" valLabelx="0" enodeid="Circ_eNode-209" labely="-24" labelrot="0" valLabRot="0" x="-364" y="-380" hflip="1" pointList="-364,-380,-492,-380,-492,-236,-596,-236,-596,-156" id="Connector-208" endpinid="Resistor-15-rPin" itemtype="Connector" labelx="-16" objectName="Connector-208" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-210: 
+<item startpinid="atmega32-43-PD1" valLabely="0" valLabelx="0" enodeid="Circ_eNode-211" labely="-24" labelrot="0" valLabRot="0" x="-364" y="-372" hflip="1" pointList="-364,-372,-484,-372,-484,-220,-556,-220,-556,-156" id="Connector-210" endpinid="Resistor-14-rPin" itemtype="Connector" labelx="-16" objectName="Connector-210" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-212: 
+<item startpinid="atmega32-43-PD2" valLabely="0" valLabelx="0" enodeid="Circ_eNode-213" labely="-24" labelrot="0" valLabRot="0" x="-364" y="-364" hflip="1" pointList="-364,-364,-476,-364,-476,-196,-524,-196,-524,-156" id="Connector-212" endpinid="Resistor-10-rPin" itemtype="Connector" labelx="-16" objectName="Connector-212" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-214: 
+<item startpinid="atmega32-43-PD3" valLabely="0" valLabelx="0" enodeid="Circ_eNode-215" labely="-24" labelrot="0" valLabRot="0" x="-364" y="-356" hflip="1" pointList="-364,-356,-468,-356,-468,-180,-484,-180,-484,-156" id="Connector-214" endpinid="Resistor-12-rPin" itemtype="Connector" labelx="-16" objectName="Connector-214" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-216: 
+<item startpinid="atmega32-43-PD4" valLabely="0" valLabelx="0" enodeid="Circ_eNode-217" labely="-24" labelrot="0" valLabRot="0" x="-364" y="-348" hflip="1" pointList="-364,-348,-444,-348,-444,-156" id="Connector-216" endpinid="Resistor-8-rPin" itemtype="Connector" labelx="-16" objectName="Connector-216" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-218: 
+<item startpinid="atmega32-43-PD5" valLabely="0" valLabelx="0" enodeid="Circ_eNode-219" labely="-24" labelrot="0" valLabRot="0" x="-364" y="-340" hflip="1" pointList="-364,-340,-404,-340,-404,-156" id="Connector-218" endpinid="Resistor-5-rPin" itemtype="Connector" labelx="-16" objectName="Connector-218" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-220: 
+<item startpinid="atmega32-43-PD6" valLabely="0" valLabelx="0" enodeid="Circ_eNode-221" labely="-24" labelrot="0" valLabRot="0" x="-364" y="-332" hflip="1" pointList="-364,-332,-372,-332,-372,-156" id="Connector-220" endpinid="Resistor-1-rPin" itemtype="Connector" labelx="-16" objectName="Connector-220" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-222: 
+<item startpinid="atmega32-43-PD7" valLabely="0" valLabelx="0" enodeid="Circ_eNode-223" labely="-24" labelrot="0" valLabRot="0" x="-300" y="-332" hflip="1" pointList="-300,-332,-300,-172,-332,-172,-332,-156" id="Connector-222" endpinid="Resistor-4-rPin" itemtype="Connector" labelx="-16" objectName="Connector-222" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-227: 
+<item startpinid="Push-226-lnod" valLabely="0" valLabelx="0" enodeid="enode-227" labely="-24" labelrot="0" valLabRot="0" x="-236" y="-484" hflip="1" pointList="-236,-484,-300,-484" id="Connector-227" endpinid="atmega32-43-PA0" itemtype="Connector" labelx="-16" objectName="Connector-227" rotation="0" Show_id="false" vflip="1"/>
+ 
+Connector-228: 
+<item startpinid="Push-226-rnod" valLabely="0" valLabelx="0" enodeid="enode-228" labely="-24" labelrot="0" valLabRot="0" x="-204" y="-484" hflip="1" pointList="-204,-484,-156,-484,-156,-252,-276,-252" id="Connector-228" endpinid="Ground-229-Gnd" itemtype="Connector" labelx="-16" objectName="Connector-228" rotation="0" Show_id="false" vflip="1"/>
+ 
+PlotterWidget-224: 
+<item maximumHeight="200" styleSheet="" layoutDirection="0" font="Ubuntu Sans,11,-1,5,50,0,0,0,0,0" size="" tabletTracking="false" maximumWidth="1000" minimumSizeHint="" accessibleName="" fullScreen="false" windowIcon="" updatesEnabled="true" childrenRegion="" normalGeometry="" minimumWidth="200" windowOpacity="1" frameSize="" minimumHeight="200" contextMenuPolicy="1" height="200" y="0" visible="false" modal="false" rect="" isActiveWindow="true" toolTip="" statusTip="" mouseTracking="false" itemtype="Plotter" focusPolicy="0" minimized="false" MaxVolt="500" windowModified="false" childrenRect="" autoFillBackground="false" windowModality="0" maximumSize="" sizeHint="" MinVolt="-500" baseSize="" maximized="false" sizePolicy="" geometry="" objectName="PlotterWidget-224" windowTitle="" x="0" toolTipDuration="-1" minimumSize="" acceptDrops="false" inputMethodHints="0" width="200" sizeIncrement="" focus="false" locale="" frameGeometry="" enabled="true" pos="" accessibleDescription="" windowFilePath="" windowIconText="" whatsThis="" palette="" cursor=""/>
+ 
+SerialPortWidget-225: 
+<item maximumHeight="170" styleSheet="" layoutDirection="0" font="Ubuntu Sans,11,-1,5,50,0,0,0,0,0" size="" tabletTracking="false" maximumWidth="450" minimumSizeHint="" accessibleName="" fullScreen="false" windowIcon="" updatesEnabled="true" childrenRegion="" normalGeometry="" minimumWidth="0" windowOpacity="1" frameSize="" minimumHeight="0" contextMenuPolicy="1" height="163" y="572" visible="false" modal="false" rect="" isActiveWindow="true" toolTip="" statusTip="" SettingsProp="ttyS0,0,3,0,0,0" mouseTracking="false" itemtype="SerialPort" focusPolicy="0" minimized="false" windowModified="false" childrenRect="" autoFillBackground="false" windowModality="0" maximumSize="" sizeHint="" baseSize="" maximized="false" sizePolicy="" geometry="" objectName="SerialPortWidget-225" windowTitle="Settings" x="258" toolTipDuration="-1" minimumSize="" acceptDrops="false" inputMethodHints="0" width="450" sizeIncrement="" focus="false" locale="" frameGeometry="" enabled="true" pos="" accessibleDescription="" windowFilePath="" windowIconText="" whatsThis="" palette="" cursor=""/>
+ 
+</circuit>

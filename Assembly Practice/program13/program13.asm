@@ -1,0 +1,56 @@
+.MODEL SMALL
+.STACK 100H
+.DATA 
+CRLF DB 0DH, 0AH, '$'
+ARR DB 1,3,0AH,0CH,4,6,2,9,7,0BH
+N DB 10
+MAX DB 0
+I DB 0
+SND DB 0
+
+MAIN PROC
+    MOV AX, @DATA
+    MOV DS, AX
+    MOV BL, N
+    MOV I, BL
+    MOV SI, 0
+    WHILE1:
+    CMP I, 0
+    JE BREAK1
+    MOV BL, MAX
+    CMP ARR[SI], BL
+    JNG BLOCK1
+    MOV BL, ARR[SI]
+    MOV MAX, BL
+    BLOCK1:
+    INC SI
+    DEC I
+    JMP WHILE1
+    BREAK1:
+    MOV BL, N
+    MOV I, BL
+    MOV SI, 0
+    WHILE2:
+    CMP I, 0
+    JE BREAK2  
+    MOV BL, SND
+    CMP ARR[SI], BL
+    JNG BLOCK2 
+    MOV BL, MAX
+    CMP ARR[SI], BL
+    JNL BLOCK2
+    MOV BL, ARR[SI]
+    MOV SND, BL
+    BLOCK2: 
+    INC SI
+    DEC I
+    JMP WHILE2
+    BREAK2:
+    MOV BH, 0
+    MOV BL, SND
+    RETURN:
+    MOV AH,04CH
+    INT 21H
+MAIN ENDP
+
+END MAIN

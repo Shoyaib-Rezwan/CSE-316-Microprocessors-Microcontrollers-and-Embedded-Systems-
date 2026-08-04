@@ -1,68 +1,62 @@
-TITLE PGM10: ARRAY SORTED CHECKER 
+.MODEL SMALL
 .STACK 100H
-.DATA
-    ARRAY DW 10, 20, 30, 25, 40
-    LEN DW 5
-    MSG1 DB 'Descending$'
-    MSG2 DB 'Ascending$'
-    MSG3 DB 'Not Sorted$'
-    CRLF DB 0DH,0AH,'$'
-.CODE
+.DATA 
+ARRAY DW 10,10,10,10,10,10,10,100,10,5
+LENGTH DW 10
+ASCENDING DW 1
+DESCENDING DW 1
+PREV DW 1 DUP(?)
+CRLF DB 0DH, 0AH, '$'
+MSG1 DB 'ASCENDING$'
+MSG2 DB 'DESCENDING$'
+MSG3 DB 'NOT SORTED$'
+
 MAIN PROC
-    MOV AX, @DATA    
+    MOV AX, @DATA
     MOV DS, AX
-    MOV CX, LEN
-    JCXZ RETURN
-    CMP CX,1
-    JE PRINT1
-    XOR AX, AX ; AX=ASCENDING
-    XOR DX, DX ; DX=DESCENDING
-    DEC CX 
+    MOV CX, LENGTH 
+    DEC CX
     XOR SI, SI
-    WHILE_:
-        MOV BX, ARRAY[SI]
-        ADD SI, 2
-        CMP BX, ARRAY[SI]
-        JL ASCENDING
-        JG DESCENDING
-        JE LOOP_WHILE
-        ASCENDING:
-            MOV AX, 1
-            JMP LOOP_WHILE
-        DESCENDING:
-            MOV DX,1
-        LOOP_WHILE:
-            LOOP WHILE_               
-    CMP AX, 0
-    JE PRINT1
-    CMP DX, 0
-    JE PRINT2
-    JMP PRINT3
+    MOV BX, ARRAY[SI]
+    MOV PREV, BX
+    ADD SI,2
+    WHILE1:
+    MOV BX, PREV
+    CMP BX, ARRAY[SI]
+    JL SETASCENDING
+    CMP BX, ARRAY[SI]
+    JG SETDESCENDING 
+    JMP LOOPWHILE1
+    SETASCENDING:
+    MOV DESCENDING,0
+    JMP LOOPWHILE1
+    SETDESCENDING:
+    MOV ASCENDING,0
+    JMP LOOPWHILE1 
+    LOOPWHILE1:
+    MOV BX, ARRAY[SI]
+    MOV PREV, BX
+    ADD SI,2
+    LOOP WHILE1
     
-    PRINT1:
-    MOV AH,9
-    LEA DX, MSG1
-    INT 21H
-    JMP RETURN
-     
-    PRINT2:
-    MOV AH,9
-    LEA DX, MSG2
-    INT 21H
-    JMP RETURN
-    
-    PRINT3:
-    MOV AH,9
+    PRINT:
+    MOV AH, 9
+    CMP ASCENDING,1
+    JE PRINTASCENDING
+    CMP DESCENDING, 1
+    JE PRINTDESCENDING
     LEA DX, MSG3
-    INT 21H
     JMP RETURN
-               
+    PRINTASCENDING:
+    LEA DX, MSG1
+    JMP RETURN
+    PRINTDESCENDING:
+    LEA DX, MSG2
+    
     RETURN:
-        
-        MOV AH,4CH
-        INT 21H
+    INT 21H
+    MOV AH,04CH
+    INT 21H
 MAIN ENDP
+
 END MAIN
-            
-    
-    
